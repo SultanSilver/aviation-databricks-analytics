@@ -1,0 +1,5 @@
+cluster_type,total_cost,effective_rate_per_hour
+SQL,238,0.22
+All-Purpose,174,0.1499
+Interactive,155,0.12
+Job,95,0.08
